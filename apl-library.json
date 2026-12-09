@@ -1,18 +1,19 @@
 {
-  "name": "pymoo",
-  "version": "1.0.0",
-  "title": "مكتبة pymoo للغة APL",
-  "description": "تحسين متعدد الأهداف. كلمات عربية للغة APL تلف حزمة pymoo.",
-  "entry": "pymoo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pymoo"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pymoo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pymoo"
+ "name": "pymoo",
+ "version": "1.0.0",
+ "title": "مكتبة pymoo للغة APL",
+ "description": "تحسين متعدد الأهداف. كلمات عربية للغة APL تلف حزمة pymoo.",
+ "entry": "pymoo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pymoo"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pymoo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pymoo",
+ "package": "pymoo"
 }
